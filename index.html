@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Duo Brew Book</title>
+<meta name="description" content="Our coffee log for the Magnifica Duo.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E8EDE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15100D" media="(prefers-color-scheme: dark)">
+<!-- These make it open full-screen like an app once it's on the iPhone home screen -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Brew Book">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=DM+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><ellipse cx="16" cy="16" rx="10" ry="13" fill="var(--espresso)" transform="rotate(25 16 16)"/><path d="M12 5 Q20 16 13 27" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linecap="round" transform="rotate(25 16 16)"/></svg>Duo Brew Book</div>
+    <button class="sync" id="sync" type="button" aria-label="Sync status. Tap to refresh."><i></i><span>Connecting…</span></button>
+  </header>
+  <main id="view"></main>
+</div>
+<button class="fab" id="fab" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Log a brew</button>
+<nav class="tabs" aria-label="Sections"><div>
+  <button type="button" data-tab="log"><svg viewBox="0 0 24 24"><path d="M5 8h12v6a6 6 0 0 1-6 6h0a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M9 3v2M13 3v2"/></svg>Log</button>
+  <button type="button" data-tab="short"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Shortlist</button>
+  <button type="button" data-tab="pantry"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="14" rx="3"/><path d="M7 3h10v4H7z"/><path d="M9 12h6"/></svg>Pantry</button>
+  <button type="button" data-tab="learn"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M8 7h7"/></svg>Learn</button>
+</div></nav>
+<div id="sheetHost"></div>
+<div id="toastHost"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Kept on this Mac only, never uploaded to GitHub:
+
+# Your old brews and notes (one-time import, already done)
+supabase/import-from-claude.sql
+
+# Local tool settings
+.claude/
+.DS_Store
